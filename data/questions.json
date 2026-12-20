@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -137,6 +137,32 @@
       "source_url": "https://prachub.com/interview-experiences/amazon-data-scientist-interview-built-around-my-research-8223",
       "source_title": "Amazon Data Scientist interview built around my research - PracHub",
       "date_added": "Dec 19"
+    },
+    {
+      "id": "data-11",
+      "role": "data",
+      "company": "Harvey",
+      "track": "Data Scientist",
+      "round": "Product / Metrics Case",
+      "question": "An AI memory feature has been created: how do you measure its effectiveness? Follow-ups: memory creation goes up 20% but memory per user has not gone up, how would you investigate; the thumbs-up rate for responses has gone up but memory use is flat, what is your hypothesis; and the PM wants to use memory used as the success metric, how would you argue your position?",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/harvey-data-scientist-interview-experience-ai-memory-metrics-and-a-request-to-repeat-the-first-round",
+      "source_title": "Harvey Data Scientist Interview Experience: AI Memory Metrics and a Request to Repeat the First Round | PracHub",
+      "date_added": "Dec 20"
+    },
+    {
+      "id": "data-12",
+      "role": "data",
+      "company": "PlayStation",
+      "track": "Data Scientist",
+      "round": "Experiment Design",
+      "question": "A homepage banner is meant to increase sales or run a promotion, and the product team decides to use ARPU to measure success: how would you set up the experiment? Follow-ups: how to calculate ARPU, secondary and guardrail metrics, whether to launch if the primary metric and guardrails move in different directions, which statistical test to use for ARPU vs. a percentage metric when ARPU is skewed by heavy spenders, and how to explain an overall negative ARPU that shows positive lift in every individual region.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/playstation-data-scientist-interview-experience-discount-sql-and-a-banner-experiment-with-conflicting-arpu",
+      "source_title": "Playstation Data Scientist Interview Experience: Discount SQL and a Banner Experiment with Conflicting ARPU | PracHub",
+      "date_added": "Dec 20"
     }
   ]
 }
