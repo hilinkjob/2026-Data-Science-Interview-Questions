@@ -1,2 +1,47 @@
-# 2026-Data-Science-Interview-Questions
-Daily Data Science and Analytics interview questions for North America tech roles by Linkjob.ai
+# Daily Data Science Interview Questions by Linkjob.ai
+
+**This interview-question repository tracks recently reported Data Science and Analytics interview questions at major North American tech companies.**
+
+✔️ While this repository includes only a fraction of available interview questions, we invite you to explore the comprehensive guides at [https://www.linkjob.ai/interview-questions/](https://www.linkjob.ai/interview-questions/). Linkjob AI is an AI interview assistant that helps you get through interviews more smoothly.
+
+---
+
+<div align="center">
+<p>
+    <a href="https://www.linkjob.ai/?utm_source=github&utm_medium=repo&utm_campaign=data">
+        <img src="./static/img/linkjob-cta.svg" alt="Try Linkjob.ai — Real-Time AI Interview Assistant" width="600">
+    </a>
+</p>
+
+---
+<h4>
+Only interview questions added in the last <span style="color: red; font-weight: bold; font-size: larger;">7</span> days are listed due to capacity constraints.
+<br>
+For a complete list, click the following link below:
+</h4>
+<a href="https://www.linkjob.ai/interview-questions/?utm_source=github&utm_medium=full_list&utm_campaign=data">
+    <img src="./static/img/full-guides-cta.svg" alt="Complete list of interview guides on Linkjob.ai" width="560">
+</a>
+</div>
+
+---
+## Daily Interview Question List
+
+The table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance.
+
+<!-- TABLE_START -->
+<p align="center"><sub>Last updated: <b>Dec 19, 2026</b> · 10 questions shown from the last 7 days</sub></p>
+
+| Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Meta** | Data Engineer | SQL | Given signups(user_id, signup_ts) and events(user_id, event_ts, event_name), calculate Day 7 retention by UTC signup date (counting users who opened the app exactly 7 calendar days after signup and excluding incomplete cohorts); follow-ups cover retaining users with no events (LEFT JOIN) and deduplicating multiple opens on Day 7. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 19 |
+| **Amazon** | Data Scientist | ML & NLP Fundamentals | Rapid-fire ML and NLP fundamentals: compare collaborative filtering vs. content-based filtering, intuitively explain the mathematical formulation of GRPO (Group Relative Policy Optimization), and defend modeling choices from past research projects. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 19 |
+| **Apple** | Data Scientist | Case Study & Coding | Build and implement a time-series forecast for supply and demand planning: walk through data exploration, method selection, and demand-variation drivers, present the reasoning to a business audience, and code the approach; follow-ups probe past project data pipelines, preprocessing, and model monitoring. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 18 |
+| **Meta** | Data Scientist | SQL / Analytics (AI-assisted) | Fraud analysis across three tables (platform reports, model data, experiment logs): find the platform where reports declined (April much lower than January) and analyze why; two tables share no join key, so assumptions must be discussed with the interviewer. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 17 |
+| **Uber** | Senior Data Scientist | Product / Metrics Case | Evaluate the business impact of a lower ETA. Follow-up: how would you evaluate it if you cannot run a switchback experiment? | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 17 |
+| **Uber** | Senior Data Scientist | Product / Metrics Case | Design a system (metrics + intervention) to help drivers or riders when the actual ETA turns out greater than the expected ETA. | [📖 Guide](https://www.linkjob.ai/interview-questions/uber-coding-interview/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 16 |
+| **Airbnb** | Senior Data Scientist | Product Case | Two case scenarios, improving search and holding conferences in certain cities; for each, define how you would measure business impact. | [📖 Guide](https://www.linkjob.ai/interview-questions/airbnb-hackerrank-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 16 |
+| **LinkedIn** | Data Scientist | Root Cause Analysis | The number of job applications generated by job recommendation emails suddenly dropped one day. Analyze why by walking the funnel (impressions, opens, clicks, applications). | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 15 |
+| **LinkedIn** | Data Scientist | SQL + Experimentation | Given an experiment cohort table (users, entry time, treatment/control) and a per-user-per-time value table, define a metric and estimate the experiment's impact: difference in means, point estimate and confidence interval. | — | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 15 |
+| **DoorDash** | Data Scientist | Experiment Design | Design an experiment for a DoorDash marketplace change, including whether to use a switchback design or geo randomization, with detailed follow-ups on experiment design. | [📖 Guide](https://www.linkjob.ai/interview-questions/doordash-hackerrank-questions/?utm_source=github&utm_medium=blog_link&utm_campaign=data) | [Real-Time AI Interview Assistant by Linkjob.ai](https://www.linkjob.ai/?utm_source=github&utm_medium=table&utm_campaign=data) | Dec 14 |
+<!-- TABLE_END -->
