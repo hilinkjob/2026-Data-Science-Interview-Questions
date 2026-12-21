@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -163,6 +163,19 @@
       "source_url": "https://prachub.com/interview-experiences/playstation-data-scientist-interview-experience-discount-sql-and-a-banner-experiment-with-conflicting-arpu",
       "source_title": "Playstation Data Scientist Interview Experience: Discount SQL and a Banner Experiment with Conflicting ARPU | PracHub",
       "date_added": "Dec 20"
+    },
+    {
+      "id": "data-13",
+      "role": "data",
+      "company": "Meta",
+      "track": "Senior Data Engineer (IC6)",
+      "round": "Phone Screen",
+      "question": "Online grocery app phone screen: given rows of item, department, and price, find the department with the highest average price and return that department with its average. Follow-ups: design a leadership dashboard and choose its metrics, show on the dashboard whether a launched feature was a success, write out the tables and columns for the data model, and design the pipeline from raw data ingestion to serving. SQL: with purchases, products, departments, and stores, a popular product is one whose revenue today is at least twice its historical average daily revenue excluding today; return the names of the top five departments in descending order of how many popular products they have today.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/meta-senior-data-engineer-interview-experience-all-new-questions-again-this-time-on-a-grocery-app-at-ic6",
+      "source_title": "Meta Senior Data Engineer Interview Experience: All New Questions Again, This Time on a Grocery App at IC6 | PracHub",
+      "date_added": "Dec 21"
     }
   ]
 }
