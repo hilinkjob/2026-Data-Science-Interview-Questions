@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -176,6 +176,19 @@
       "source_url": "https://prachub.com/interview-experiences/meta-senior-data-engineer-interview-experience-all-new-questions-again-this-time-on-a-grocery-app-at-ic6",
       "source_title": "Meta Senior Data Engineer Interview Experience: All New Questions Again, This Time on a Grocery App at IC6 | PracHub",
       "date_added": "Dec 21"
+    },
+    {
+      "id": "data-14",
+      "role": "data",
+      "company": "Kikoff",
+      "track": "Data Scientist",
+      "round": "Technical Screen",
+      "question": "SQL, pandas, and an email campaign case: SQL with LAG, LEAD, and window functions, where a request for the top 3 must include ties. Pandas with GROUPBY and JOIN to calculate metrics such as CTR by dimension, starting by describing the tables and noticing that an impression column stored as object contained nonnumeric characters. Case: an email campaign run in two regions showed positive lift overall, but one region was negative and the other positive; discuss Simpson's paradox, whether you would agree if marketing wanted to launch it in all markets and why, and why randomization might give different regional sample distributions in each experimental group. Statistics: explain p-value and power, and for a given sample size find the expectation and variance when one out of every five people clicks versus when each person has a 20% probability of clicking.",
+      "related_guide": null,
+      "related_guide_match": null,
+      "source_url": "https://prachub.com/interview-experiences/kikoff-data-scientist-interview-experience-sql-pandas-and-a-two-region-email-campaign",
+      "source_title": "Kikoff Data Scientist Interview Experience: SQL, Pandas, and a Two-Region Email Campaign | PracHub",
+      "date_added": "Dec 22"
     }
   ]
 }
