@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -189,6 +189,19 @@
       "source_url": "https://prachub.com/interview-experiences/kikoff-data-scientist-interview-experience-sql-pandas-and-a-two-region-email-campaign",
       "source_title": "Kikoff Data Scientist Interview Experience: SQL, Pandas, and a Two-Region Email Campaign | PracHub",
       "date_added": "Dec 22"
+    },
+    {
+      "id": "data-15",
+      "role": "data",
+      "company": "ByteDance",
+      "track": "Senior Data Scientist (TikTok)",
+      "round": "Technical Screen",
+      "question": "Design an executive dashboard for TikTok's one-to-one messaging feature — which metrics would you choose? Plus a SQL screen testing multi-condition filtering and join semantics (LEFT JOIN + WHERE behaving as INNER JOIN, and ON vs. USING).",
+      "related_guide": "https://www.linkjob.ai/interview-questions/tiktok-interview-process/",
+      "related_guide_match": "company",
+      "source_url": "https://prachub.com/interview-experiences/bytedance-senior-data-scientist-interview-experience-sql-filters-and-one-to-one-messaging-metrics",
+      "source_title": "ByteDance Senior Data Scientist Interview Experience: SQL Filters and One-to-One Messaging Metrics | PracHub",
+      "date_added": "Dec 23"
     }
   ]
 }
