@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -202,6 +202,19 @@
       "source_url": "https://prachub.com/interview-experiences/bytedance-senior-data-scientist-interview-experience-sql-filters-and-one-to-one-messaging-metrics",
       "source_title": "ByteDance Senior Data Scientist Interview Experience: SQL Filters and One-to-One Messaging Metrics | PracHub",
       "date_added": "Dec 23"
+    },
+    {
+      "id": "data-16",
+      "role": "data",
+      "company": "Two Sigma",
+      "track": "Data Scientist",
+      "round": "Online Assessment",
+      "question": "Two-part technical assessment: (1) given an unsorted list of points with distinct x-coordinates forming a piecewise linear curve, answer many y-interpolation queries efficiently (extending the nearest end segment for out-of-range x); (2) given aligned daily temperatures for NYC and 8 nearby towns, find the highest-variance and highest-Pearson-correlation towns, then perform greedy forward feature selection with linear regression to pick 3 towns minimizing validation MSE.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/two-sigma-hackerrank-oa/",
+      "related_guide_match": "company+round",
+      "source_url": "https://prachub.com/interview-experiences/two-sigma-data-scientist-interview-experience-interpolation-temperature-models-and-streaming-regression",
+      "source_title": "Two Sigma Data Scientist Interview Experience: Interpolation, Temperature Models, and Streaming Regression | PracHub",
+      "date_added": "Dec 24"
     }
   ]
 }
