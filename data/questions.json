@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -215,6 +215,19 @@
       "source_url": "https://prachub.com/interview-experiences/two-sigma-data-scientist-interview-experience-interpolation-temperature-models-and-streaming-regression",
       "source_title": "Two Sigma Data Scientist Interview Experience: Interpolation, Temperature Models, and Streaming Regression | PracHub",
       "date_added": "Dec 24"
+    },
+    {
+      "id": "data-17",
+      "role": "data",
+      "company": "Uber",
+      "track": "Data Scientist",
+      "round": "Technical Screen / Onsite",
+      "question": "Two-part technical loop: (1) write SQL aggregations computing grouped category means and answer applied A/B testing and causal inference questions focused on experiment design and statistical validity; (2) solve graph algorithm problems in a follow-up coding round.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/uber-coding-interview/",
+      "related_guide_match": "company (coding guide)",
+      "source_url": "https://prachub.com/interview-experiences/uber-data-scientist-interview-with-several-data-science-rounds-13151",
+      "source_title": "Uber Data Scientist interview with several data science rounds | PracHub",
+      "date_added": "Dec 25"
     }
   ]
 }
