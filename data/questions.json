@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -228,6 +228,19 @@
       "source_url": "https://prachub.com/interview-experiences/uber-data-scientist-interview-with-several-data-science-rounds-13151",
       "source_title": "Uber Data Scientist interview with several data science rounds | PracHub",
       "date_added": "Dec 25"
+    },
+    {
+      "id": "data-18",
+      "role": "data",
+      "company": "Databricks",
+      "track": "Data Engineer",
+      "round": "Technical Assessment / Architecture Loop",
+      "question": "Multi-stage data engineering loop: (1) complete 3–4 online PySpark and Spark SQL coding exercises; (2) walk solution architects through designing an end-to-end data pipeline from the ground up; and (3) troubleshoot Spark internals (including how spill works) alongside SQL and Spark performance-tuning scenarios.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/databricks-software-engineer-interview/",
+      "related_guide_match": "company (SWE guide)",
+      "source_url": "https://prachub.com/interview-experiences/databricks-data-engineer-interview-with-spark-and-an-early-project-deep-dive-11545",
+      "source_title": "Databricks Data Engineer interview with Spark and an early project deep dive | PracHub",
+      "date_added": "Dec 26"
     }
   ]
 }
