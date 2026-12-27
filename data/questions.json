@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -241,6 +241,19 @@
       "source_url": "https://prachub.com/interview-experiences/databricks-data-engineer-interview-with-spark-and-an-early-project-deep-dive-11545",
       "source_title": "Databricks Data Engineer interview with Spark and an early project deep dive | PracHub",
       "date_added": "Dec 26"
+    },
+    {
+      "id": "data-19",
+      "role": "data",
+      "company": "Circle",
+      "track": "Data Scientist",
+      "round": "Technical Screen (SQL)",
+      "question": "SQL screen on three tables (transactions, users, and asset decimal places): (1) calculate each account's net flow, adding inflows and subtracting outflows, converting BIGINT timestamps to DATETIME in MySQL and matching the expected output to exactly two decimal places; and (2) after a switch to PostgreSQL, compute the time elapsed in days between each account's first and last transactions.",
+      "related_guide": "https://www.linkjob.ai/interview-questions/circle-codesignal-test/",
+      "related_guide_match": "company (assessment guide)",
+      "source_url": "https://prachub.com/interview-experiences/circle-data-scientist-interview-experience-a-switch-from-mysql-to-postgresql-between-questions",
+      "source_title": "Circle Data Scientist Interview Experience: A Switch from MySQL to PostgreSQL Between Questions | PracHub",
+      "date_added": "Dec 27"
     }
   ]
 }
