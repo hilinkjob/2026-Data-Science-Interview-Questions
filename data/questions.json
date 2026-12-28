@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -254,6 +254,19 @@
       "source_url": "https://prachub.com/interview-experiences/circle-data-scientist-interview-experience-a-switch-from-mysql-to-postgresql-between-questions",
       "source_title": "Circle Data Scientist Interview Experience: A Switch from MySQL to PostgreSQL Between Questions | PracHub",
       "date_added": "Dec 27"
+    },
+    {
+      "id": "data-20",
+      "role": "data",
+      "company": "Capital One",
+      "track": "Senior Data Scientist (DS Manager)",
+      "round": "Onsite (Business Case / Role Play)",
+      "question": "Senior DS onsite: (1) business case: given a vegan burger's selling price and cost, compute the profit; then, given the previous price and cost, work out how many burgers must be sold at a 2:3 ratio to reach the previous profit level and how many to maintain the previous margin, and discuss which factors you would consider and what could make it fail; (2) role play: a store has a very long customer line - how would you solve it?",
+      "related_guide": "https://www.linkjob.ai/interview-questions/capital-one-codesignal-questions-preparation-tips-experience/",
+      "related_guide_match": "company (CodeSignal guide)",
+      "source_url": "https://prachub.com/interview-experiences/capital-one-senior-data-scientist-interview-experience-a-long-queue-role-play-without-any-guidance",
+      "source_title": "Capital One Senior Data Scientist Interview Experience: A Long Queue Role Play Without Any Guidance | PracHub",
+      "date_added": "Dec 28"
     }
   ]
 }
