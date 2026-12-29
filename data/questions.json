@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -267,6 +267,19 @@
       "source_url": "https://prachub.com/interview-experiences/capital-one-senior-data-scientist-interview-experience-a-long-queue-role-play-without-any-guidance",
       "source_title": "Capital One Senior Data Scientist Interview Experience: A Long Queue Role Play Without Any Guidance | PracHub",
       "date_added": "Dec 28"
+    },
+    {
+      "id": "data-21",
+      "role": "data",
+      "company": "PlayStation",
+      "track": "Product Analyst",
+      "round": "Final Rounds (Behavioral, Product Case, Presentation)",
+      "question": "Three final rounds: (1) behavioral with the VP of Analytics on how you move a project forward, what you do when you hit obstacles, how you handle disagreements, and what kind of onboarding helps you get up to speed; (2) product case with a search-team PM: if metrics point in different directions - subscription revenue goes up but search volume goes down - do you launch? And lifetime value is the company's north star metric, but an experiment barely moved it up - how do you interpret that?; (3) a self-prepared 45-minute presentation plus Q&A, given in the office.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
+      "source_url": "https://prachub.com/interview-experiences/playstation-product-analyst-interview-experience-two-virtual-rounds-and-a-trip-to-the-office-to-present",
+      "source_title": "PlayStation Product Analyst Interview Experience: Two Virtual Rounds and a Trip to the Office to Present | PracHub",
+      "date_added": "Dec 29"
     }
   ]
 }
