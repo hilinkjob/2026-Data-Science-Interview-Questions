@@ -280,6 +280,19 @@
       "source_url": "https://prachub.com/interview-experiences/playstation-product-analyst-interview-experience-two-virtual-rounds-and-a-trip-to-the-office-to-present",
       "source_title": "PlayStation Product Analyst Interview Experience: Two Virtual Rounds and a Trip to the Office to Present | PracHub",
       "date_added": "Dec 29"
+    },
+    {
+      "id": "data-22",
+      "role": "data",
+      "company": "Revelio Labs",
+      "track": "Data Engineer (Data/ML Engineer)",
+      "round": "Take-home + Technical Interview",
+      "question": "Technical interview after a take-home walkthrough, questions given in a shared doc: (1) given corporate ownership records (parent, child, start, end), where a missing end means the parent still owns the child and parent = child marks a root, output every ancestor-descendant pair (including grandparents and grandchildren) with the correct start and end dates - intersect the time intervals along each path (latest start, earliest end, missing end = infinity), drop empty intersections, merge overlapping intervals when there are multiple paths, and guard against cycles; follow-up: how would you do it in SQL (recursive CTE)? (2) How would you put a job-embedding inference pipeline into production (clean the job title, route the description to different models by language, embed past work experience, table lookup, ensemble, then find the top 10 matches among 20,000 occupation vectors), minimize total latency, and scale it? (3) System design: a pipeline that processes several million job postings per day.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
+      "source_url": "https://prachub.com/interview-experiences/revelio-labs-data-engineer-interview-experience-a-take-home-company-ownership-over-time-and-job-embeddings",
+      "source_title": "Revelio Labs Data Engineer Interview Experience: A Take-Home, Company Ownership Over Time and Job Embeddings | PracHub",
+      "date_added": "Dec 29"
     }
   ]
 }
