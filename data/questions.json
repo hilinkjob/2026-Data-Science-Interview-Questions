@@ -301,8 +301,8 @@
       "track": "Data Scientist",
       "round": "Onsite",
       "question": "Four-round onsite: (1) behavioral with the CTO: if you had to give negative feedback to a cross-functional partner, how would you give it - what feedback did you give and why did you need to give it; (2) experiments: describe an experiment of your own and defend it layer by layer - which test to use, common problems in setting up an experiment, and how to handle or anticipate them; (3) product case: for a new feature that submits disputes to credit bureaus and handles them intelligently, how would you measure whether the feature is good (primary, secondary, and guardrail metrics), and how would you evaluate a new in-app banner users click through to file a dispute; (4) project deep dive with a senior interviewer from the technical team.",
-      "related_guide": null,
-      "related_guide_match": null,
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
       "source_url": "https://prachub.com/interview-experiences/kikoff-data-scientist-interview-experience-four-rounds-on-feedback-experiments-and-credit-disputes",
       "source_title": "Kikoff Data Scientist Interview Experience: Four Rounds on Feedback, Experiments, and Credit Disputes | PracHub",
       "date_added": "Dec 30"
