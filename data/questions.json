@@ -306,6 +306,19 @@
       "source_url": "https://prachub.com/interview-experiences/kikoff-data-scientist-interview-experience-four-rounds-on-feedback-experiments-and-credit-disputes",
       "source_title": "Kikoff Data Scientist Interview Experience: Four Rounds on Feedback, Experiments, and Credit Disputes | PracHub",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "data-24",
+      "role": "data",
+      "company": "Akuna Capital",
+      "track": "Data Scientist",
+      "round": "Online Assessment (second round)",
+      "question": "43-minute second-round OA with seven questions plus one video question, including: (1) 100 light bulbs start off and 100 engineers each toggle every k-th bulb (engineer 1 toggles every bulb, engineer 2 every second bulb, ..., engineer 100 only bulb 100) - how many bulbs remain on at the end? (2) 30 traders are hired into two offices, each office getting at least one trader - what is the last digit of the number of possible assignments? (3) 10-minute video question: how would you test the hypothesis that a walk after lunch makes the rest of the day more focused?",
+      "related_guide": "https://www.linkjob.ai/interview-questions/akuna-capital-hackerrank-test/",
+      "related_guide_match": "company (Akuna Capital HackerRank OA guide)",
+      "source_url": "https://prachub.com/interview-experiences/akuna-capital-data-scientist-interview-experience-second-round-oa-with-seven-questions-and-a-video-question",
+      "source_title": "Akuna Capital Data Scientist Interview Experience: Second-Round OA with Seven Questions and a Video Question | PracHub",
+      "date_added": "Dec 30"
     }
   ]
 }
