@@ -1,6 +1,6 @@
 {
   "repo": "Daily Data Science Interview Questions by Linkjob.ai",
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "roles": {
     "data": {
       "name": "Data Science & Analytics (Data)",
@@ -319,6 +319,19 @@
       "source_url": "https://prachub.com/interview-experiences/akuna-capital-data-scientist-interview-experience-second-round-oa-with-seven-questions-and-a-video-question",
       "source_title": "Akuna Capital Data Scientist Interview Experience: Second-Round OA with Seven Questions and a Video Question | PracHub",
       "date_added": "Dec 30"
+    },
+    {
+      "id": "data-25",
+      "role": "data",
+      "company": "Chime",
+      "track": "Data Scientist",
+      "round": "SQL Round + Virtual Onsite",
+      "question": "SQL round: given a users table (user ID, enrollment date, iOS or Android platform, web or mobile segment, operating cost) and a transactions table (transaction ID, date, amount), calculate day-seven (D7) retention, then rank the results with window functions and group them by platform. The virtual onsite had three parts: a cross-functional case study, a presentation using a deck prepared ahead of time, and an experimentation round.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
+      "source_url": "https://prachub.com/interview-experiences/chime-data-scientist-interview-with-a-d7-retention-sql-exercise-f22113e45f1efc3f6764adf7",
+      "source_title": "Chime Data Scientist interview with a D7 retention SQL exercise | PracHub",
+      "date_added": "Dec 31"
     }
   ]
 }
