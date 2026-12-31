@@ -332,6 +332,19 @@
       "source_url": "https://prachub.com/interview-experiences/chime-data-scientist-interview-with-a-d7-retention-sql-exercise-f22113e45f1efc3f6764adf7",
       "source_title": "Chime Data Scientist interview with a D7 retention SQL exercise | PracHub",
       "date_added": "Dec 31"
+    },
+    {
+      "id": "data-26",
+      "role": "data",
+      "company": "Intuit",
+      "track": "Staff Data Scientist",
+      "round": "Technical Screen + Onsite",
+      "question": "Recruiter screen and hiring manager interview on past experience and projects. Technical screen: one SQL question and one Python (pandas) question (AI prompting was allowed), plus walking through an experiment or causal-inference project from scratch (or a toy mini case study if you have none). Onsite: (1) a one-hour presentation - self-introduction, a project presentation, and a craft demo built from a team-specific take-home data analysis assignment; (2) skip-level: a mini case tied to the team's work plus discussion of the take-home; (3) hiring manager: the team's current projects and more take-home discussion; (4) stakeholder: behavioral questions.",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
+      "source_url": "https://prachub.com/interview-experiences/intuit-staff-data-scientist-interview-experience-an-offer-in-one-month-with-a-team-specific-craft-demo",
+      "source_title": "Intuit Staff Data Scientist Interview Experience: An Offer in One Month with a Team-Specific Craft Demo | PracHub",
+      "date_added": "Dec 31"
     }
   ]
 }
