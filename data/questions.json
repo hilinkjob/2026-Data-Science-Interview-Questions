@@ -345,6 +345,19 @@
       "source_url": "https://prachub.com/interview-experiences/intuit-staff-data-scientist-interview-experience-an-offer-in-one-month-with-a-team-specific-craft-demo",
       "source_title": "Intuit Staff Data Scientist Interview Experience: An Offer in One Month with a Team-Specific Craft Demo | PracHub",
       "date_added": "Dec 31"
+    },
+    {
+      "id": "data-27",
+      "role": "data",
+      "company": "Robinhood",
+      "track": "Senior Data Scientist",
+      "round": "Recruiter Screen + Technical/Product Interview",
+      "question": "Combined technical and product interview: answer a SQL joins question and walk through a project where you used data to make a decision. Product case on a hypothetical Robinhood product: reason about its return on investment and how you would test the idea with an A/B experiment. (Onsite: four rounds - Product Analytics, Product Jam, SQL and Python, and Experimentation.)",
+      "related_guide": "https://www.linkjob.ai/hub/ai-interview-assistant-for-data-scientists/",
+      "related_guide_match": "role (DS guide)",
+      "source_url": "https://prachub.com/interview-experiences/robinhood-senior-data-scientist-interview-with-sql-joins-and-a-product-roi-case-1099",
+      "source_title": "Robinhood Senior Data Scientist interview with SQL joins and a product ROI case | PracHub",
+      "date_added": "Jan 1"
     }
   ]
 }
