@@ -57,6 +57,15 @@ def parse_date_added(date_added, generated_at):
     return candidate
 
 
+def format_date_added_with_year(date_added, generated_at):
+    added = parse_date_added(date_added, generated_at)
+    return f"{date_added}, {added.year}"
+
+
+def format_generated_at(generated_at):
+    return f"{generated_at.strftime('%b')} {generated_at.day}, {generated_at.year}"
+
+
 def in_display_window(question, generated_at):
     added = parse_date_added(question["date_added"], generated_at)
     window_start = generated_at - timedelta(days=WINDOW_DAYS - 1)
@@ -112,10 +121,13 @@ def build_block(data):
     generated_at = parse_generated_at(data.get("generated_at"))
     stored = data_questions(data)
     rows = displayed_questions(data, generated_at)
-    latest = rows[0]["date_added"] if rows else f"{generated_at.strftime('%b')} {generated_at.day}"
-    year = generated_at.year
+    latest = (
+        format_date_added_with_year(rows[0]["date_added"], generated_at)
+        if rows
+        else format_generated_at(generated_at)
+    )
     out = [
-        f"<p align=\"center\"><sub>Last updated: <b>{latest}, {year}</b> · "
+        f"<p align=\"center\"><sub>Last updated: <b>{latest}</b> · "
         f"{len(rows)} questions shown from the last {WINDOW_DAYS} days</sub></p>",
         "",
     ]
@@ -153,6 +165,20 @@ def validate(data, readme, stored, rows, generated_at):
             errors.append(f"non-data question rendered: {q['id']}")
     if "github.com/hilinkjob/" in readme:
         errors.append("README must not link to other hilinkjob GitHub repositories")
+    expected_latest = (
+        format_date_added_with_year(rows[0]["date_added"], generated_at)
+        if rows
+        else format_generated_at(generated_at)
+    )
+    if f"Last updated: <b>{expected_latest}</b>" not in readme:
+        errors.append(f"Last updated must use year-rollover date {expected_latest!r}")
+    for q in rows:
+        rolled = parse_date_added(q["date_added"], generated_at)
+        wrong_year = f"{q['date_added']}, {generated_at.year}"
+        if rolled.year != generated_at.year and wrong_year in readme:
+            errors.append(
+                f"{q['id']} date_added {q['date_added']!r} must not be shown as {wrong_year}"
+            )
     for err in errors:
         print("INVALID:", err)
     print(

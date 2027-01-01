@@ -30,7 +30,7 @@ For a complete list, click the following link below:
 The table lists the company, role/track, interview round, a concise summary of the question, a related Linkjob AI guide (when one exists), and a link to real-time AI interview assistance.
 
 <!-- TABLE_START -->
-<p align="center"><sub>Last updated: <b>Dec 31, 2027</b> · 9 questions shown from the last 7 days</sub></p>
+<p align="center"><sub>Last updated: <b>Dec 31, 2026</b> · 9 questions shown from the last 7 days</sub></p>
 
 | Company | Role / Track | Round | Question | Related Guide | Real-Time AI Help | Date Added |
 | --- | --- | --- | --- | --- | --- | --- |
